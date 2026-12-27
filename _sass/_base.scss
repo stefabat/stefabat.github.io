@@ -167,7 +167,8 @@ blockquote {
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;
-    font-family: monospace;
+    font-size: 0.85rem;
+    text-align: center;
 
     p {
       display: inline-block;
@@ -350,9 +351,10 @@ blockquote {
 
 .social {
   text-align: center;
+  margin-top: 6rem;
 
   .contact-icons {
-    font-size: 4rem;
+    font-size: 1.75rem;
 
     a {
       i::before {
@@ -673,9 +675,10 @@ footer.sticky-bottom {
 
         abbr {
           display: inline-block;
+          width: 5.5rem;
           background-color: var(--global-theme-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
+          padding-left: 0.25rem;
+          padding-right: 0.25rem;
 
           a {
             color: white;

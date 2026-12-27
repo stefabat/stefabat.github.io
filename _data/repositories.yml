@@ -1,12 +1,15 @@
-github_users:
-  - torvalds
-  - alshedivat
-
-github_repos:
-  - alshedivat/al-folio
-  - twbs/bootstrap
-  - jekyll/jekyll
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - jpswalsh/academicons
-  - mathjax/MathJax
+- name: CP2K
+  repo: cp2k/cp2k
+  description: Atomistic simulation package. I work on the active-space embedding module.
+- name: OpenMolcas
+  url: https://gitlab.com/Molcas/OpenMolcas
+  description: Multiconfigurational quantum chemistry. I work on the CASPT2 module.
+- name: Skala
+  repo: microsoft/skala
+  description: Deep-learning exchange-correlation functional.
+- name: Lebedev.jl
+  repo: stefabat/Lebedev.jl
+  description: Julia library for generating Lebedev quadrature grids.
+- name: MolecularIntegrals
+  repo: stefabat/MolecularIntegrals
+  description: Tutorial and implementation of the McMurchie-Davidson scheme in Julia.

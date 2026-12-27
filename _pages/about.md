@@ -2,18 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: Postdoctoral researcher at the <a href='https://www.chem.uzh.ch/en.html'>University of Zurich</a>.
+subtitle: Senior Researcher at <a href='https://www.microsoft.com/en-us/research/lab/microsoft-research-ai-for-science/'>Microsoft Research AI for Science</a>, Amsterdam.
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>Department of Chemistry</p>
-    <p>Irchel Campus - 38 J 44</p>
-    <p>University of Zurich</p>
-    <p>Winterthruerstrasse 190</p>
-    <p>CH-8048 Zurich, Swizterland</p>
+    <p>Me, sitting on Per-Olov Löwdin chair in Uppsala! =D</p>
 
 news: false  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
@@ -21,8 +17,8 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a computational scientist working at the intersection of electronic structure theory, scientific machine learning, and quantum computing. At Microsoft Research AI for Science, I develop data-driven methods that make quantum-mechanical simulations of molecules and materials more accurate and scalable.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research has spanned multireference quantum chemistry, density-functional embedding, hybrid quantum-classical algorithms, and machine-learned exchange-correlation functionals. I also contribute to open-source scientific software, including [CP2K](https://www.cp2k.org/) and [OpenMolcas](https://gitlab.com/Molcas/OpenMolcas).
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Before joining Microsoft, I was an NCCR MARVEL postdoctoral researcher at the University of Zurich and an SNSF postdoctoral researcher at Uppsala University. I received my PhD in Theoretical Chemistry and Computational Modeling from Toulouse University and the University of Perugia, and my BSc and MSc in Computational Science and Engineering from ETH Zurich.

@@ -1,6 +1,9 @@
 "JMM":
   url: https://www.springer.com/journal/894
-  color: "#00369f"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
 
 "JCP":
   url: https://pubs.aip.org/aip/jcp
@@ -40,4 +43,5 @@
 
 "Springer":
   url: https://www.springer.com/
+  color: "#00369f"
 

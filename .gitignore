@@ -8,4 +8,6 @@ _site
 .tweet-cache
 Gemfile.lock
 vendor
+# private CV sources
+_data/*.pdf
 

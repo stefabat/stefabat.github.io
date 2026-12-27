@@ -7,6 +7,10 @@ nav: true
 nav_order: 1
 ---
 <!-- _pages/publications.md -->
+<div class="text-right" style="margin-top: -4rem;">
+  <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" title="Google Scholar" aria-label="Google Scholar" style="font-size: 1.75rem;"><i class="ai ai-google-scholar"></i></a>
+</div>
+
 <div class="publications">
 
 {% bibliography -f {{ site.scholar.bibliography }} %}
