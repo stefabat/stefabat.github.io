@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Me, sitting on Per-Olov Löwdin chair in Uppsala! =D</p>
+    <p>Me, sitting on Per-Olov<br>Löwdin's chair in Uppsala!</p>
 
 news: false  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts

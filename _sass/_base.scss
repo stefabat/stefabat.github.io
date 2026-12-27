@@ -167,8 +167,8 @@ blockquote {
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;
-    font-size: 0.85rem;
-    text-align: center;
+    font-family: monospace;
+    font-size: 0.87rem;
 
     p {
       display: inline-block;
@@ -349,12 +349,20 @@ blockquote {
 
 // Social (bottom)
 
+// Fill the window (minus navbar, top margin and fixed footer) so the icons sit at the bottom
+.about-page {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 11rem);
+}
+
 .social {
   text-align: center;
-  margin-top: 6rem;
+  margin-top: auto;
+  padding-top: 3rem;
 
   .contact-icons {
-    font-size: 1.75rem;
+    font-size: 2rem;
 
     a {
       i::before {
